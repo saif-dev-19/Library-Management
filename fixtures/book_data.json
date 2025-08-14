@@ -1,0 +1,115 @@
+[
+  {
+    "model": "books.category",
+    "pk": 1,
+    "fields": {
+      "name": "Science Fiction",
+      "description": "Fictional stories based on futuristic science and technology."
+    }
+  },
+  {
+    "model": "books.category",
+    "pk": 2,
+    "fields": {
+      "name": "Fantasy",
+      "description": "Books with magical and mythical elements."
+    }
+  },
+  {
+    "model": "books.category",
+    "pk": 3,
+    "fields": {
+      "name": "Mystery",
+      "description": "Suspense and crime-solving stories."
+    }
+  },
+  {
+    "model": "books.author",
+    "pk": 1,
+    "fields": {
+      "name": "Isaac Asimov",
+      "bio_graphy": "A prolific science fiction writer and professor of biochemistry."
+    }
+  },
+  {
+    "model": "books.author",
+    "pk": 2,
+    "fields": {
+      "name": "J.K. Rowling",
+      "bio_graphy": "British author, best known for the Harry Potter series."
+    }
+  },
+  {
+    "model": "books.author",
+    "pk": 3,
+    "fields": {
+      "name": "Agatha Christie",
+      "bio_graphy": "English writer known for her 66 detective novels."
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 1,
+    "fields": {
+      "title": "Foundation",
+      "author": 1,
+      "isbn": "9780553293357",
+      "category": 1,
+      "published_year": 1951,
+      "total_copies": 10,
+      "available_copies": 7
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 2,
+    "fields": {
+      "title": "Harry Potter and the Sorcerer's Stone",
+      "author": 2,
+      "isbn": "9780747532699",
+      "category": 2,
+      "published_year": 1997,
+      "total_copies": 15,
+      "available_copies": 10
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 3,
+    "fields": {
+      "title": "Murder on the Orient Express",
+      "author": 3,
+      "isbn": "9780062693662",
+      "category": 3,
+      "published_year": 1934,
+      "total_copies": 8,
+      "available_copies": 5
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 4,
+    "fields": {
+      "title": "I, Robot",
+      "author": 1,
+      "isbn": "9780553382563",
+      "category": 1,
+      "published_year": 1950,
+      "total_copies": 12,
+      "available_copies": 9
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 5,
+    "fields": {
+      "title": "Harry Potter and the Chamber of Secrets",
+      "author": 2,
+      "isbn": "9780439064873",
+      "category": 2,
+      "published_year": 1998,
+      "total_copies": 15,
+      "available_copies": 12
+    }
+  }
+]
